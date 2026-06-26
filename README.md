@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi 👋, I'm Aryaman Modi
 
-<!--
-**Aryaman-Modi/aryaman-modi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Graduate passionate about Machine Learning, Data Science and Python Development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 B.E. in Computer Engineering
+- 📊 Post Graduate Program in Data Science
+- 📄 Springer Published Research Author
+- 🐍 Python | SQL | Machine Learning
+- 🌱 Currently exploring Machine Learning and AI
+
+---
+
+## 🛠 Tech Stack
+
+**Languages**
+
+- Python
+- SQL
+- Java
+
+**Machine Learning**
+
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+
+**Visualization**
+
+- Tableau
+- Microsoft Excel
+
+**Tools**
+
+- Git
+- GitHub
+- Linux
+- Jupyter Notebook
+- Google Colab
+
+---
+
+## 🚀 Featured Projects
+
+- Customer Churn Prediction
+- Customer Segmentation using Machine Learning
+- Smart Precision Irrigation System
+- E-Cell VNIT Website
+
+---
+
+## 📚 Research
+
+Springer Publication
+
+**Weather Forecasting and Precision Irrigation using Machine Learning**
+
+Presented at **ACDIS 2024, BITS Pilani Goa**
+
+---
+
+## 📫 Connect with Me
+
+LinkedIn
+
+Email: modiaryaman@gmail.com
