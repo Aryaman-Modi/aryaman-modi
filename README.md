@@ -77,6 +77,6 @@ Presented at **ACDIS 2024, BITS Pilani Goa**
 
 ## 📫 Connect with Me
 
-LinkedIn
+LinkedIn : www.linkedin.com/in/aryaman-modi-8a834a200
 
-Email: modiaryaman@gmail.com
+Email : modiaryaman@gmail.com
